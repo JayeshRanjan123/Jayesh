@@ -54,6 +54,7 @@ TRAIN_GT_DIR_B  = "/content/drive/MyDrive/ShanghaiTech/part_B/train_data/ground-
 TEST_IMG_DIR_B  = "/content/drive/MyDrive/ShanghaiTech/part_B/test_data/images"
 TEST_GT_DIR_B   = "/content/drive/MyDrive/ShanghaiTech/part_B/test_data/ground-truth"
 
+Task-1
 import os
 import cv2
 import numpy as np
@@ -156,6 +157,8 @@ if __name__ == "__main__":
     # visualize one sample
     visualize_sample(dataset, idx=0)
 
+
+Task-2
 import os, glob
 import torch
 from torch.utils.data import Dataset
@@ -225,6 +228,8 @@ class CrowdDataset(Dataset):
         density_map = torch.tensor(density_map, dtype=torch.float32).unsqueeze(0)
 
         return self.tf(img), density_map
+
+Task-3
 
 import os, glob, cv2, numpy as np, scipy.io as sio, matplotlib.pyplot as plt
 import torch, torch.nn as nn, torch.nn.functional as F
@@ -661,6 +666,7 @@ rmse = np.sqrt(np.mean((np.array(preds) - np.array(gts))**2))
 print(f"MAE: {mae:.2f}")
 print(f"RMSE: {rmse:.2f}")
 
+Task-4
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app_task4.py
 # # ===============================
@@ -795,18 +801,18 @@ print(f"RMSE: {rmse:.2f}")
 import os
 
 # Twilio
-os.environ["TWILIO_SID"] = "ACb767a8abdb83f9ee422d56ccd8d5125a"
-os.environ["TWILIO_TOKEN"] = "c5f34fad92d97572638816fd51f574a6"
-os.environ["TWILIO_FROM"] = "+14482882382"
-os.environ["ALERT_PHONE"] = "+919121816603"
+os.environ["TWILIO_SID"] = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+os.environ["TWILIO_TOKEN"] = "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+os.environ["TWILIO_FROM"] = "+xxxxxxxxxxxxxxx"
+os.environ["ALERT_PHONE"] = "+xxxxxxxxxxxxx"
 
 # Email
-os.environ["EMAIL_USER"] = "jayeshseelam@gmail.com"
-os.environ["EMAIL_PASS"] = "oihczimnxralkvkz"   # Google App Password
-os.environ["ALERT_EMAIL"] = "jayeshseelam@gmail.com"
+os.environ["EMAIL_USER"] = "xxxxxxxxxxxxxx@gmail.com"
+os.environ["EMAIL_PASS"] = "xxxxxxxxxxxxxxxxxx"   # Google App Password
+os.environ["ALERT_EMAIL"] = "xxxxxxxxxxxxx@gmail.com"
 
 # Ngrok
-os.environ["NGROK_AUTH_TOKEN"] = "33H1hmOAW5Nf9xGsHgD1Hv2mGI3_24hizpZqejW2a5eznUuuH"  # ngrok auth token
+os.environ["NGROK_AUTH_TOKEN"] = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"  # ngrok auth token
 
 # -------------------------------
 # 2️⃣ Configure and Start Ngrok
